@@ -6,7 +6,7 @@
   "AlternateCategory": "Editor Tools",
   "PackageType": "Package",
   "LicenseTypes": [
-    "Purchase"
+    "Subscription"
   ],
   "VersionDependencyMode": "SemVer",
   "Tags": [

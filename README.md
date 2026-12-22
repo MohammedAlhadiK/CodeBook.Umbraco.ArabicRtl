@@ -72,10 +72,30 @@ To show the **login screen** in Arabic as well, set the site's default UI langua
 }
 ```
 
+## Pricing
+
+| Licence | Price | Covers |
+|---|---|---|
+| Single site | **$149 per year** | One production domain and all its subdomains, including staging |
+| Agency | **$499 per year** | Up to 10 client sites |
+
+**Launch offer:** the first 10 customers pay **$99** for the first year of a single-site licence.
+
+Prices are in US dollars. Localhost is always free, so you can try everything before you buy. A licence includes the
+updates released during the year. If you don't renew it, the package switches off and the backoffice goes back to plain
+Umbraco.
+
+To buy, or to ask about an invoice, a purchase order or more sites, email [mohammed.s.alhadik@gmail.com](mailto:mohammed.s.alhadik@gmail.com).
+
 ## Licence key
 
 The package is commercial. **On localhost it works without a key**, so you can try it and develop with it freely.
-On any other domain it needs a licence key, which you receive when you buy a licence. Add it to `appsettings.json`
+On any other domain it needs a licence key.
+
+Licences are yearly, per website: see the [current prices](#pricing).
+
+**To buy a licence**, email [mohammed.s.alhadik@gmail.com](mailto:mohammed.s.alhadik@gmail.com) with the domains you want to
+use it on. You receive a key by email; add it to `appsettings.json`
 (or to an environment variable `ArabicRtl__LicenceKey`):
 
 ```json
