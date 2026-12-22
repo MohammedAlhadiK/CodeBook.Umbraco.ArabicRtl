@@ -1,0 +1,44 @@
+{
+  "$schema": "https://marketplace.umbraco.com/umbraco-marketplace-schema.json",
+  "Title": "Arabic (RTL) for the Umbraco backoffice",
+  "Description": "Completes Umbraco's Arabic translation (about 730 backoffice terms that Umbraco leaves in English, plus several hundred labels it hard-codes in English, with correct Arabic plurals) and switches the backoffice and login screen to right-to-left when a user's language is Arabic. Adds IBM Plex Sans Arabic for Arabic text and fixes the resizable sidebar in RTL. Commercial: free on localhost; other domains need a licence key.",
+  "Category": "Translations",
+  "AlternateCategory": "Editor Tools",
+  "PackageType": "Package",
+  "LicenseTypes": [
+    "Purchase"
+  ],
+  "VersionDependencyMode": "SemVer",
+  "Tags": [
+    "arabic",
+    "rtl",
+    "right-to-left",
+    "localization",
+    "translation",
+    "backoffice",
+    "العربية"
+  ],
+  "AuthorDetails": {
+    "Name": "codeBook"
+  },
+  "DocumentationUrl": "https://github.com/MohammedAlhadiK/CodeBook.Umbraco.ArabicRtl#readme",
+  "IssueTrackerUrl": "https://github.com/MohammedAlhadiK/CodeBook.Umbraco.ArabicRtl/issues",
+  "Screenshots": [
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/MohammedAlhadiK/CodeBook.Umbraco.ArabicRtl/main/screenshots/01-content-arabic.png",
+      "Caption": "The content section in Arabic, laid out right-to-left"
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/MohammedAlhadiK/CodeBook.Umbraco.ArabicRtl/main/screenshots/03-settings.png",
+      "Caption": "Settings and health check in Arabic"
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/MohammedAlhadiK/CodeBook.Umbraco.ArabicRtl/main/screenshots/04-users.png",
+      "Caption": "The users section in Arabic"
+    },
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/MohammedAlhadiK/CodeBook.Umbraco.ArabicRtl/main/screenshots/02-content-english.png",
+      "Caption": "The same site for an English user: unchanged"
+    }
+  ]
+}

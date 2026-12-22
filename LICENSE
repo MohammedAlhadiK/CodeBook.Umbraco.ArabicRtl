@@ -1,0 +1,47 @@
+Arabic (RTL) for the Umbraco backoffice - Commercial Licence
+
+Copyright (c) 2026 codeBook. All rights reserved.
+
+This software (the "Software") is licensed, not sold. Use of the Software, other than for
+evaluation and development as described in section 1, requires a licence purchased
+from the copyright holder. By installing or using the Software you
+agree to these terms.
+
+1. Grant. Subject to payment of the applicable fee, the copyright holder grants you a
+   non-exclusive, non-transferable licence to install and use the Software on the
+   domains stated in your licence key.
+
+   Evaluation and development. Without a paid licence you may install and use the
+   Software only for evaluation and development on your own computer, on the
+   "localhost" host name, and not on any site that is accessible to others.
+
+2. Restrictions. You may not, except as expressly permitted in writing by the copyright
+   holder:
+   a. copy, distribute, sell, sublicense, rent or lend the Software, in whole or in part,
+      or publish it in any package feed or repository;
+   b. modify the Software, or create or distribute derivative works of it, other than for
+      your own internal use with a licensed installation;
+   c. remove or alter this licence or any copyright notice.
+
+3. Ownership. The copyright holder retains all rights, title and interest in the Software.
+
+4. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+   FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+5. Limitation of liability. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+6. Termination. This licence ends automatically if you breach its terms. On termination
+   you must stop using the Software and delete all copies.
+
+For licensing enquiries, contact the copyright holder.
+
+---
+
+Third-party component: the bundled font files in
+wwwroot/App_Plugins/CodeBook.Umbraco.ArabicRtl/licensed/fonts/ (IBM Plex Sans Arabic) are not
+covered by this licence. They are Copyright IBM Corp., with Reserved Font Name "Plex", and are
+licensed under the SIL Open Font License, Version 1.1; see fonts/IBMPlexSansArabic-OFL.txt.
+They are distributed unmodified, and are not sold separately from the package.
