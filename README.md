@@ -7,6 +7,12 @@ Built and tested on Umbraco 19.
 
 ![The content section in Arabic, laid out right-to-left](screenshots/01-content-arabic.png)
 
+## Demo video
+
+About a minute, without sound: click the picture to watch it.
+
+[![Watch the demo video of the Arabic backoffice](video/poster.png)](video/demo.mp4)
+
 ## What it does
 
 When a user's UI language is Arabic:
