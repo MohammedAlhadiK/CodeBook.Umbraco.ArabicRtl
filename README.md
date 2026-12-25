@@ -9,9 +9,9 @@ Built and tested on Umbraco 19.
 
 ## Demo video
 
-About a minute, without sound: click the picture to watch it.
+About a minute, without sound. For full quality, [download the MP4](https://github.com/MohammedAlhadiK/CodeBook.Umbraco.ArabicRtl/raw/main/video/demo.mp4).
 
-[![Watch the demo video of the Arabic backoffice](video/poster.png)](video/demo.mp4)
+![Demo video of the Arabic backoffice](video/demo.webp)
 
 ## What it does
 
